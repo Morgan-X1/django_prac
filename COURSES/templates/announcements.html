@@ -1,0 +1,86 @@
+{% load static %}
+<html data-bs-theme="light" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>announcements</title>
+    <link rel="stylesheet" href="{% static 'assets/bootstrap/css/bootstrap.min.css' %}">
+    <link rel="stylesheet" href="{% static 'assets/css/Bootstrap-4---Photo-Gallery.css' %}">
+</head>
+
+<body style="background-color: #9eeaf9">
+  <nav class="navbar navbar-expand-lg navbar-light bg-light mb-3">
+        <div class="container">
+<!--            <a class="navbar-brand fw-bold" href="#"></a>-->
+            <div class="ms-auto">
+                <a class="btn btn-primary" href="{% url 'courses' %}">BACK</a>
+<!--                <a class="btn btn-primary" href="{% url 'add_trainer' %}">ADD TRAINER</a>-->
+            </div>
+        </div>
+    </nav>
+
+    <h1 class="text-center">ANNOUNCEMENTS</h1>
+    <div class="container py-4 py-xl-5">
+        <div class="row mb-5">
+            <div class="col-md-8 col-xl-6 text-center mx-auto">
+                <h2>NEW COURSES ALERT</h2>
+                <p>Unlock Your Tech Future Today</p>
+                <p>Join Our Most In-Demand Tech Courses</p>
+                <p>Build Skills for Tomorrow’s Digital Careers</p>
+
+                <p>Start Learning. Start Creating. Start Growing.</p>
+            </div>
+        </div>
+        <div class="row gy-4 row-cols-1 row-cols-md-2 row-cols-xl-3">
+            <div class="col">
+                <div class="card"><img class="object-fit-cover card-img-top w-100 d-block" style="height: 200px;" src="https://images.unsplash.com/photo-1607706189992-eae578626c86?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+                    <div class="card-body p-4">
+                        <p class="text-primary mb-0 card-text">New Course</p>
+                        <h4 class="card-title">Software Engineering</h4>
+                        <p class="card-text">Gain practical skills in coding, web development, and building real applications. This course teaches you the fundamentals needed to start your journey as a software developer, whether you’re new or growing your skills.</p>
+                        <div class="d-flex"><img class="rounded-circle object-fit-cover flex-shrink-0 me-3" width="50" height="50" src="https://plus.unsplash.com/premium_photo-1678197937465-bdbc4ed95815?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+                            <div>
+                                <p class="fw-bold mb-0">John Smith</p>
+                                <p class="text-muted mb-0">Director of Academics</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card"><img class="object-fit-cover card-img-top w-100 d-block" style="height: 200px;" src="https://plus.unsplash.com/premium_photo-1683121710572-7723bd2e235d?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+                    <div class="card-body p-4">
+                        <p class="text-primary mb-0 card-text">New Course</p>
+                        <h4 class="card-title">Generative AI</h4>
+                        <p class="card-text">Learn how modern AI creates text, images, and smart tools. This course gives you hands-on practice with AI applications, chatbot building, and automation—perfect for beginners looking to enter the fast-growing AI world.</p>
+                        <div class="d-flex"><img class="rounded-circle object-fit-cover flex-shrink-0 me-3" width="50" height="50" src="https://plus.unsplash.com/premium_photo-1678197937465-bdbc4ed95815?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+                            <div>
+                                <p class="fw-bold mb-0">John Smith</p>
+                                <p class="text-muted mb-0">Director of Academics</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card"><img class="object-fit-cover card-img-top w-100 d-block" style="height: 200px;" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZGF0YSUyMGFuYWx5dGljc3xlbnwwfHwwfHx8MA%3D%3D">
+                    <div class="card-body p-4">
+                        <p class="text-primary mb-0 card-text">New Course</p>
+                        <h4 class="card-title">Data Analysis</h4>
+                        <p class="card-text">Master essential tools like Excel, SQL, and Python to turn data into insights. Learn how to clean, analyze, and visualize data through real projects that prepare you for data-driven jobs.</p>
+                        <div class="d-flex"><img class="rounded-circle object-fit-cover flex-shrink-0 me-3" width="50" height="50" src="https://plus.unsplash.com/premium_photo-1678197937465-bdbc4ed95815?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+                            <div>
+                                <p class="fw-bold mb-0">John Smith</p>
+                                <p class="text-muted mb-0">Director of Academics</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="{% static 'assets/bootstrap/js/bootstrap.min.js' %}"></script>
+</body>
+
+</html>

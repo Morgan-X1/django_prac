@@ -1,0 +1,37 @@
+{% load static %}
+<html data-bs-theme="light" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>form</title>
+    <link rel="stylesheet" href="{% static 'assets/bootstrap/css/bootstrap.min.css' %}">
+</head>
+
+<body style="background: linear-gradient(black, rgb(195,195,195) 77%, white), rgb(179,46,46);">
+    <section class="position-relative py-4 py-xl-5">
+        <div class="container position-relative">
+            <div class="row d-flex justify-content-center">
+                <div class="col-md-8 col-lg-6 col-xl-5 col-xxl-4">
+                    <div class="card mb-5">
+                        <div class="card-body p-sm-5" style="background: linear-gradient(white 13%, black 82%), var(--bs-warning);">
+                            <h2 class="text-center mb-4">TRAINERS</h2>
+                            <form method="POST" enctype="multipart/form-data">
+                                {% csrf_token %}
+                                <div class="mb-3"><input class="form-control" type="text" id="name-2" name="name" placeholder="Name"></div>
+                                <div class="mb-3"><input class="form-control" type="text" id="email-2" name="experience" placeholder="Experience"></div>
+                                <div class="mb-3"><textarea class="form-control" id="message-2" name="biography" rows="6" placeholder="Biography"></textarea></div>
+                                <div>
+                                    <a href="{% url 'courses' %}" class="btn btn-primary w-100 mt-3 d-block">Cancel</a>
+                                    <button class="btn btn-primary w-100 mt-3 d-block" type="submit">SAVE DETAILS</button></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="{% static 'assets/bootstrap/js/bootstrap.min.js' %}"></script>
+</body>
+
+</html>

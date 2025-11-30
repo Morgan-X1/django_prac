@@ -1,0 +1,52 @@
+{% load static %}
+<html data-bs-theme="light" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>trainers</title>
+    <link rel="stylesheet" href="{% static 'assets/bootstrap/css/bootstrap.min.css' %}">
+</head>
+
+<body style="background-color: #9eeaf9">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light mb-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">TRAINERS</a>
+            <div class="ms-auto">
+                <a class="btn btn-primary" href="{% url 'courses' %}">BACK</a>
+                <a class="btn btn-primary" href="{% url 'add_trainer' %}">ADD TRAINER</a>
+            </div>
+        </div>
+    </nav>
+
+    <h1 class="text-center">TRAINERS</h1>
+    <div class="table-responsive">
+        <table class="table">
+            <thead class="table-dark">
+                <tr class="text-secondary-emphasis">
+                    <th>NAME</th>
+                    <th>EXPERIENCE</th>
+                    <th>BIO</th>
+                    <th>ACTION</th>
+                </tr>
+            </thead>
+            <tbody>
+            {% for trainer in trainers %}
+            <tr>
+                <td>{{trainer.name}}</td>
+                <td>{{trainer.experience}}</td>
+                <td>{{trainer.biography}}</td>
+                <td>
+                    <a href="{% url 'delete_trainer' trainer.id %}" class="btn btn-sm btn-danger" onclick="return confirm('Are you sure you want to delete the Trainer')">Delete</a>
+                </td>
+
+            </tr>
+            {% endfor %}
+
+            </tbody>
+        </table>
+    </div>
+    <script src="{% static 'assets/bootstrap/js/bootstrap.min.js %'}"></script>
+</body>
+
+</html>
